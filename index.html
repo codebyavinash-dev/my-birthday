@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For The Birthday Star ✨</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="particles"></canvas>
+    <audio id="bgMusic" loop> <source src="assets/bg-music.mp3" type="audio/mpeg"></audio>
+    <button id="musicToggle" class="music-btn">🔊</button>
+
+    <!-- STEP 0 : PASSWORD GATE -->
+    <section id="gate">
+        <div class="gate-card">
+            <h1>Access Reserved ✨</h1>
+            <p class="subtitle">Only for the Birthday Star</p>
+
+            <input type="password" id="passwordInput" placeholder="Enter your secret word..." />
+            
+            <button id="enterBtn">Enter</button>
+
+            <p id="errorMsg"></p>
+        </div>
+    </section>
+
+    <!-- STEP 1 : COUNTDOWN PHASE -->
+<section id="countdownSection" class="hidden">
+    <div class="countdown-container">
+        <h2 class="countdown-title">Something special is about to begin… ✨</h2>
+
+        <div class="timer">
+            <div class="time-box">
+                <span id="days">00</span>
+                <p>Days</p>
+            </div>
+            <div class="time-box">
+                <span id="hours">00</span>
+                <p>Hours</p>
+            </div>
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <p>Minutes</p>
+            </div>
+            <div class="time-box">
+                <span id="seconds">00</span>
+                <p>Seconds</p>
+            </div>
+        </div>
+
+        <p class="countdown-note">Until the world celebrates you 💛</p>
+    </div>
+</section>
+
+    <!-- NEXT SECTION (Hidden for now) -->
+    <section id="mainContent" class="hidden">
+    <div class="intro-container">
+        <h2 id="line1"></h2>
+        <h2 id="line2"></h2>
+        <h1 id="herName" class="hidden-name">Sandhya ✨</h1>
+        <button id="continueBtn" class="continue-btn hidden-btn">shall we continue..?</button>
+    </div>
+</section>
+
+<!--chapterone-->
+
+<section id="chapterOne" class="hidden">
+    <div class="chapter-container">
+        <h2>because today is about you 🌸</h2>
+        <p>or slightly more personal.. today isn't just any day... its the day someone rare, beautiful, and unforgettable came into the world.
+        
+        </p>
+    </div>
+</section>
+
+<!--memory-->
+
+<section id="memorySection" class="hidden">
+    <div class="memory-container">
+        <h2>Moments I Quietly Saved 🌸</h2>
+
+        <div class="polaroid-grid">
+
+            <div class="polaroid">
+                <img src="assets/IMG_20241102_102644.jpg" alt="Memory 1">
+                <p>That laugh... the one that makes the world brighter.</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="assets/IMG_20241102_102724.jpg" alt="Memory 2">
+                <p>A quiet glance a thousand unspoken words.</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="assets/IMG_20241102_102748.jpg" alt="Memory 3">
+                <p>the way you always light up even the smallest moments.✨</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="assets/IMG_20241102_102724.jpg" alt="Memory 2">
+                <p>little moments, big memories... forever in my heart..</p>
+            </div>
+            
+
+        </div>
+    </div>
+</section>
+
+<!--admire section-->
+
+<section id="admireSection" class="hidden">
+    <div class="admire-container">
+        <h2>Why I Admire You 🌷</h2>
+
+        <div class="admire-grid">
+
+            <div class="admire-card">
+                <h3>✨ Your Kindness</h3>
+                <p>You care in ways most people don’t even notice.</p>
+            </div>
+
+            <div class="admire-card">
+                <h3>🌸 Your Simplicity</h3>
+                <p>you're naturally makes everything feel lighter.</p>
+            </div>
+
+            <div class="admire-card">
+                <h3>🌙 Your Calm Energy</h3>
+                <p>Even your silence feels peaceful.</p>
+            </div>
+
+            <div class="admire-card">
+                <h3>🌟 The Way You Are</h3>
+                <p>You don’t have to change anything. You’re rare already.</p>
+            </div>
+
+            <div class="admire-card">
+                <h3>✨ Your Kindness</h3>
+                <p>one smile of yours can change the day completely.</p>
+            </div>
+
+            <div class="admire-card">
+                <h3>🌸 Your Simplicity</h3>
+                <p>you always think of others, quietly and sincerely.</p>
+            </div>
+
+
+        </div>
+    </div>
+</section>
+
+<!--finalsection-->
+
+<section id="finalSection" class="hidden">
+    <div class="final-container">
+        <h2 id="finalLine1"></h2>
+        <h2 id="finalLine2"></h2>
+        <h1 id="birthdayWish"></h1>
+
+        <button id="finalBtn" class="final-btn hidden-btn">
+            Thank you for existing ✨
+        </button>
+    </div>
+</section>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
